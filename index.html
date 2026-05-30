@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simulacro Placement Test UPC</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="exam-shell">
+      <section class="hero" aria-labelledby="exam-title">
+        <div>
+          <p class="eyebrow">Simulacro final realista</p>
+          <h1 id="exam-title">Placement Test UPC</h1>
+          <p class="hero-copy">
+            Selecciona una opcion por pregunta. En listening puedes escuchar cada dialogo
+            maximo dos veces usando la voz del navegador.
+          </p>
+        </div>
+        <div class="score-preview" aria-label="Resumen del examen">
+          <span>70</span>
+          <small>preguntas</small>
+        </div>
+      </section>
+
+      <section id="exam-picker" class="exam-picker" aria-label="Seleccion de examen"></section>
+
+      <nav class="section-tabs" aria-label="Secciones del examen">
+        <a href="#reading">Reading</a>
+        <a href="#grammar">Grammar</a>
+        <a href="#listening">Listening</a>
+      </nav>
+
+      <form id="exam-form" class="exam-form">
+        <div id="exam-content"></div>
+
+        <section class="finish-panel">
+          <div>
+            <h2>Finalizar examen</h2>
+            <p>Revisa que hayas respondido todo antes de calcular tu resultado.</p>
+          </div>
+          <button class="primary-button" type="submit">Ver puntaje</button>
+        </section>
+      </form>
+
+      <section id="result" class="result-panel" aria-live="polite" hidden></section>
+    </main>
+
+    <script src="index.js"></script>
+  </body>
+</html>
